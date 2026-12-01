@@ -7,7 +7,7 @@ Biomarker Entity Types Controlled Vocabulary File
 Description: BiomarkerKB controlled vocabulary for describing which aspect of
              the entity is being assessed for each biomarker.
 Name:        aspect_type.txt
-Release:     2026_02_17
+Release:     2026_12_01
 Location:    https://github.com/clinical-biomarkers/biomarker-controlled-vocabulary/blob/main/aspect_type.txt
 
 --------------------------------------------------------------------------------
@@ -21,6 +21,7 @@ and ‘level’ (the aspect). This document describes the possible aspect types:
     * expression
     * sequence variation
     * modification
+    * structural variation
 
 Each entry consists of the following line codes:
 
@@ -92,5 +93,18 @@ EQ   Alteration; NCIT:C28344
 EX   AKT1 S473 Phosphorylation; https://biomarkerkb.org/canonical/AN4659
 NT   Except in rare cases, this term should not be used directly. Instead, a
 NT   specific modification should be indicated.
+//
+ID   structural variation
+AC   AS-0005
+DE   Any difference in the gross arrangement of the parts of an entity.
+UF   Entities that differ when specifically comparing the overall arrangement
+UF   of its subsections. As pertains to chromosomes, this would include large
+UF   deletions, insertions, duplications, inversions, and translocations.
+HI   structural variation
+CH   deletion; duplication; insertion; inversion; translocation;
+EQ   Genomic Structural Variation; MESH:D056914
+EX   11q23 translocation; https://biomarkerkb.org/canonical/SP9291
+NT   This does not include three-dimensional structure differences, as 3D
+NT   structure does not pertain to biomarkers.
 //
 
