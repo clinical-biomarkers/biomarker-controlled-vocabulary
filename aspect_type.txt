@@ -32,6 +32,8 @@ AC    Accession   Unique identifier (BM-xxxx)  Once
 DE    Definition  Definition/description       Once; line wrapping possible
 UF    Used For    Instructions for use         Once; line wrapping possible
 HI    Hierarchy                                Optional; zero or more
+CH    Child term  List of applicable subterms  Optional; zero or once; line
+                                                 wrapping possible
 SY    Synonym                                  Optional; zero or more
 EQ    Equivalent  External identifier with     Optional; zero or more
                     same meaning
